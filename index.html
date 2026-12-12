@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oyun Bölümü</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #10131d;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.card {
+  background: #1c2233;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 35px #0008;
+}
+h1 { color: #a78bfa; }
+.points {
+  background: #292f45;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+.points strong {
+  display: block;
+  font-size: 32px;
+  color: #a78bfa;
+  margin-top: 8px;
+}
+button {
+  background: #7956df;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+p { color: #c5c9d8; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🎮 Oyun Bölümü</h1>
+  <p>Oyun alanına hoş geldin!</p>
+
+  <div class="points">
+    Sanal Oyun Puanın
+    <strong id="puan">100</strong>
+  </div>
+
+  <button onclick="puanEkle()">+10 Sanal Puan</button>
+
+  <p style="margin-top:25px;font-size:12px;">
+    Bu sayfa yalnızca ücretsiz eğlence ve sanal puan denemesi içindir.
+    Gerçek para işlemi yapılmaz.
+  </p>
+</div>
+
+<script>
+let puan = 100;
+
+function puanEkle() {
+  puan += 10;
+  document.getElementById("puan").textContent = puan;
+}
+</script>
+</body>
+</html>
